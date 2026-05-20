@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>燕桂田 · 完整12日课程表（按文档）</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: #faf8f0; font-family: system-ui, sans-serif; padding: 20px 16px 50px; color: #2d3e2b; }
+        .header { text-align: center; margin-bottom: 24px; }
+        .header h1 { font-size: 28px; color: #3a6b3a; }
+        .tab-bar { display: flex; background: white; border-radius: 60px; overflow: hidden; margin-bottom: 20px; flex-wrap: wrap; }
+        .tab { flex: 1; text-align: center; padding: 12px 0; font-weight: 600; cursor: pointer; background: #f0f0e8; color: #5a6e4a; min-width: 100px; }
+        .tab.active { background: #f4a261; color: white; }
+        .course-card { background: white; border-radius: 28px; padding: 20px; margin-bottom: 20px; display: none; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+        .course-card.active-age { display: block; }
+        .age-badge { display: inline-block; background: #e9f5e6; padding: 6px 16px; border-radius: 30px; font-size: 14px; margin-bottom: 16px; }
+        .day-card { border-bottom: 1px solid #eee; padding: 14px 0; }
+        .day-title { font-weight: bold; font-size: 18px; color: #3a6b3a; margin-bottom: 8px; }
+        .course-grid { display: grid; grid-template-columns: 1fr; gap: 8px; margin-top: 6px; }
+        .course-item { font-size: 14px; background: #f9f9f5; padding: 8px 12px; border-radius: 16px; }
+        .course-time { color: #f4a261; font-weight: 500; margin-right: 8px; }
+        .note { background: #fff6e5; border-radius: 20px; padding: 12px; margin-top: 16px; font-size: 13px; }
+        .btn { display: inline-block; background: #6b8c5c; color: white; padding: 10px 20px; border-radius: 40px; text-decoration: none; margin: 8px 4px; }
+    </style>
+</head>
+<body>
+<div class="header"><h1>📅 燕桂田12日夏令营·完整课表</h1><p>严格依据官方课程文档 | 12天2980元全包</p></div>
+<div class="tab-bar">
+    <div class="tab active" data-age="low">6-8岁·快乐成长营</div>
+    <div class="tab" data-age="mid">9-11岁·探索成长营</div>
+    <div class="tab" data-age="high">12-14岁·逐梦成长营</div>
+</div>
+
+<!-- 低龄段 6-8岁 完整12日课程（文档原文主题） -->
+<div id="lowAge" class="course-card active-age">
+    <div class="age-badge">🌟 启蒙陪伴型（6-8岁）· 每日4节课主题</div>
+    <!-- 第1日 -->
+    <div class="day-card"><div class="day-title">第1日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>燕桂田初见·破冰小游戏</div><div class="course-item"><span class="course-time">第2课：</span>安全小卫士·初识安全知识</div><div class="course-item"><span class="course-time">第3课：</span>自然盲盒·初识田野之美</div><div class="course-item"><span class="course-time">第4课：</span>友谊盲盒·开启同伴之旅</div></div></div>
+    <div class="day-card"><div class="day-title">第2日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>时间管理小达人·认识时间</div><div class="course-item"><span class="course-time">第2课：</span>整理小能手·收纳小技巧</div><div class="course-item"><span class="course-time">第3课：</span>绘本共读·好习惯小故事</div><div class="course-item"><span class="course-time">第4课：</span>萌系运动·快乐闯关</div></div></div>
+    <div class="day-card"><div class="day-title">第3日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>安全小剧场·应急自救</div><div class="course-item"><span class="course-time">第2课：</span>植物拓印·自然创作</div><div class="course-item"><span class="course-time">第3课：</span>黏土DIY·萌系小动物</div><div class="course-item"><span class="course-time">第4课：</span>心声漂流瓶·表达心愿</div></div></div>
+    <div class="day-card"><div class="day-title">第4日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>文明礼仪小课堂·礼貌待人</div><div class="course-item"><span class="course-time">第2课：</span>户外寻宝·自然探索</div><div class="course-item"><span class="course-time">第3课：</span>绘本剧场·沉浸式演绎</div><div class="course-item"><span class="course-time">第4课：</span>趣味跳绳·快乐运动</div></div></div>
+    <div class="day-card"><div class="day-title">第5日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>时间管理进阶·按时完成任务</div><div class="course-item"><span class="course-time">第2课：</span>植物拼贴画·创意创作</div><div class="course-item"><span class="course-time">第3课：</span>丢沙包·同伴互动</div><div class="course-item"><span class="course-time">第4课：</span>每日分享·我的收获</div></div></div>
+    <div class="day-card"><div class="day-title">第6日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>安全勋章打卡·回顾安全知识</div><div class="course-item"><span class="course-time">第2课：</span>立体贺卡DIY·感恩祝福</div><div class="course-item"><span class="course-time">第3课：</span>自然观察·昆虫小世界</div><div class="course-item"><span class="course-time">第4课：</span>惊喜彩蛋·创意小礼品</div></div></div>
+    <div class="day-card"><div class="day-title">第7日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>中期复盘·我的成长</div><div class="course-item"><span class="course-time">第2课：</span>手工拼接·小组创意</div><div class="course-item"><span class="course-time">第3课：</span>萌系障碍赛·进阶挑战</div><div class="course-item"><span class="course-time">第4课：</span>友谊盲盒·再遇新朋友</div></div></div>
+    <div class="day-card"><div class="day-title">第8日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>习惯养成手账·总结复盘</div><div class="course-item"><span class="course-time">第2课：</span>手绘T恤·专属创作</div><div class="course-item"><span class="course-time">第3课：</span>户外散步·田野观察</div><div class="course-item"><span class="course-time">第4课：</span>故事圈·分享小故事</div></div></div>
+    <div class="day-card"><div class="day-title">第9日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>安全小知识·防溺水专项</div><div class="course-item"><span class="course-time">第2课：</span>自然标本·制作与保存</div><div class="course-item"><span class="course-time">第3课：</span>趣味儿歌·传唱美好</div><div class="course-item"><span class="course-time">第4课：</span>小组互动·默契比拼</div></div></div>
+    <div class="day-card"><div class="day-title">第10日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>文明礼仪·践行美德</div><div class="course-item"><span class="course-time">第2课：</span>卡通造型手工·创意发挥</div><div class="course-item"><span class="course-time">第3课：</span>户外游戏·快乐相伴</div><div class="course-item"><span class="course-time">第4课：</span>感恩手账·记录美好</div></div></div>
+    <div class="day-card"><div class="day-title">第11日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>成长手账·完善总结</div><div class="course-item"><span class="course-time">第2课：</span>创意作品展·准备环节</div><div class="course-item"><span class="course-time">第3课：</span>绘本创意绘画·延伸创作</div><div class="course-item"><span class="course-time">第4课：</span>结营节目·初步排练</div></div></div>
+    <div class="day-card"><div class="day-title">第12日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>结营展示·我的成长</div><div class="course-item"><span class="course-time">第2课：</span>成长微电影·回顾时光</div><div class="course-item"><span class="course-time">第3课：</span>感恩分享·致谢相伴</div><div class="course-item"><span class="course-time">第4课：</span>结营颁奖·收获满满</div></div></div>
+    <div class="note">📌 注：以上每课均有详细内容与收获，详见官方课程文档。</div>
+</div>
+
+<!-- 中龄段 9-11岁 完整12日课程 -->
+<div id="midAge" class="course-card">
+    <div class="age-badge">⚙️ 能力提升型（9-11岁）· 每日4节课主题</div>
+    <div class="day-card"><div class="day-title">第1日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>燕桂田启航·品牌深度解读</div><div class="course-item"><span class="course-time">第2课：</span>安全防护进阶·应急实操</div><div class="course-item"><span class="course-time">第3课：</span>科技启蒙·简易科学实验</div><div class="course-item"><span class="course-time">第4课：</span>团队协作·破冰挑战赛</div></div></div>
+    <div class="day-card"><div class="day-title">第2日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>AI简易启蒙·智能小车操控</div><div class="course-item"><span class="course-time">第2课：</span>科学创意海报·设计与制作</div><div class="course-item"><span class="course-time">第3课：</span>户外探索·田野观察与记录</div><div class="course-item"><span class="course-time">第4课：</span>小组创意vlog·初步拍摄</div></div></div>
+    <div class="day-card"><div class="day-title">第3日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>编程启蒙·scratch简易动画</div><div class="course-item"><span class="course-time">第2课：</span>手工创意改造·废旧物品变废为宝</div><div class="course-item"><span class="course-time">第3课：</span>户外定向越野·线索寻找</div><div class="course-item"><span class="course-time">第4课：</span>vlog剪辑·初步制作</div></div></div>
+    <div class="day-card"><div class="day-title">第4日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>安全知识复盘·应急演练</div><div class="course-item"><span class="course-time">第2课：</span>烘焙DIY·卡通小饼干</div><div class="course-item"><span class="course-time">第3课：</span>沉浸式剧本杀·环保小侦探</div><div class="course-item"><span class="course-time">第4课：</span>隐藏任务·创意积分兑换</div></div></div>
+    <div class="day-card"><div class="day-title">第5日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>科学实验·火山爆发模拟</div><div class="course-item"><span class="course-time">第2课：</span>木工简易制作·小摆件</div><div class="course-item"><span class="course-time">第3课：</span>野外生存基础·搭建帐篷</div><div class="course-item"><span class="course-time">第4课：</span>每日复盘·团队总结</div></div></div>
+    <div class="day-card"><div class="day-title">第6日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>AI进阶·语音互动小制作</div><div class="course-item"><span class="course-time">第2课：</span>科学创意海报·完善与展示</div><div class="course-item"><span class="course-time">第3课：</span>户外取水·野外生存技巧</div><div class="course-item"><span class="course-time">第4课：</span>团队汇演·节目构思</div></div></div>
+    <div class="day-card"><div class="day-title">第7日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>中期复盘·成长回顾</div><div class="course-item"><span class="course-time">第2课：</span>急救实操进阶·外伤处理</div><div class="course-item"><span class="course-time">第3课：</span>沉浸式剧本杀·团结闯关记</div><div class="course-item"><span class="course-time">第4课：</span>vlog完善·创意优化</div></div></div>
+    <div class="day-card"><div class="day-title">第8日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>编程进阶·动画优化</div><div class="course-item"><span class="course-time">第2课：</span>手工创意·环保手袋制作</div><div class="course-item"><span class="course-time">第3课：</span>短途徒步·耐力挑战</div><div class="course-item"><span class="course-time">第4课：</span>创意积分统计·成果回顾</div></div></div>
+    <div class="day-card"><div class="day-title">第9日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>科学实验·彩虹雨模拟</div><div class="course-item"><span class="course-time">第2课：</span>烘焙进阶·纸杯蛋糕</div><div class="course-item"><span class="course-time">第3课：</span>户外创意打卡·自然摄影</div><div class="course-item"><span class="course-time">第4课：</span>团队汇演·节目排练</div></div></div>
+    <div class="day-card"><div class="day-title">第10日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>安全专项·防诈骗知识</div><div class="course-item"><span class="course-time">第2课：</span>废旧物品改造·创意摆件</div><div class="course-item"><span class="course-time">第3课：</span>野外生存·简易工具制作</div><div class="course-item"><span class="course-time">第4课：</span>vlog展示·互相点评</div></div></div>
+    <div class="day-card"><div class="day-title">第11日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>科技成果整理·作品汇总</div><div class="course-item"><span class="course-time">第2课：</span>创意成果展·布置筹备</div><div class="course-item"><span class="course-time">第3课：</span>团队汇演·最终排练</div><div class="course-item"><span class="course-time">第4课：</span>成长手册·完善总结</div></div></div>
+    <div class="day-card"><div class="day-title">第12日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>创意成果展·作品展示</div><div class="course-item"><span class="course-time">第2课：</span>成长微电影·观看回顾</div><div class="course-item"><span class="course-time">第3课：</span>团队汇演·精彩呈现</div><div class="course-item"><span class="course-time">第4课：</span>结营颁奖·展望未来</div></div></div>
+    <div class="note">📌 注：以上每课均有详细内容与收获，详见官方课程文档。</div>
+</div>
+
+<!-- 高龄段 12-14岁 完整12日课程 -->
+<div id="highAge" class="course-card">
+    <div class="age-badge">🚀 视野拓展型（12-14岁）· 每日4节课主题</div>
+    <div class="day-card"><div class="day-title">第1日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>燕桂田逐梦·品牌理念践行</div><div class="course-item"><span class="course-time">第2课：</span>户外拓展·攀岩基础挑战</div><div class="course-item"><span class="course-time">第3课：</span>职业体验·小侦探初探</div><div class="course-item"><span class="course-time">第4课：</span>创意辩论赛·热点话题探讨</div></div></div>
+    <div class="day-card"><div class="day-title">第2日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>公益实践·环保宣传策划</div><div class="course-item"><span class="course-time">第2课：</span>短视频创意创作·脚本设计</div><div class="course-item"><span class="course-time">第3课：</span>户外生存·庇护所搭建</div><div class="course-item"><span class="course-time">第4课：</span>成长规划·目标细化</div></div></div>
+    <div class="day-card"><div class="day-title">第3日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>职业体验·医生模拟实践</div><div class="course-item"><span class="course-time">第2课：</span>短视频拍摄·素材收集</div><div class="course-item"><span class="course-time">第3课：</span>户外拓展·定向越野进阶</div><div class="course-item"><span class="course-time">第4课：</span>创意积分·任务挑战</div></div></div>
+    <div class="day-card"><div class="day-title">第4日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>公益实践·社区志愿服务</div><div class="course-item"><span class="course-time">第2课：</span>演讲与口才·即兴演讲训练</div><div class="course-item"><span class="course-time">第3课：</span>户外生存·野外取水与过滤</div><div class="course-item"><span class="course-time">第4课：</span>短视频剪辑·初步制作</div></div></div>
+    <div class="day-card"><div class="day-title">第5日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>职业体验·设计师模拟</div><div class="course-item"><span class="course-time">第2课：</span>创意辩论赛·进阶比拼</div><div class="course-item"><span class="course-time">第3课：</span>户外探险日记·撰写与分享</div><div class="course-item"><span class="course-time">第4课：</span>每日复盘·成长反思</div></div></div>
+    <div class="day-card"><div class="day-title">第6日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>公益故事分享会·传递温暖</div><div class="course-item"><span class="course-time">第2课：</span>未来职业规划海报·设计</div><div class="course-item"><span class="course-time">第3课：</span>户外拓展·攀岩进阶挑战</div><div class="course-item"><span class="course-time">第4课：</span>短视频优化·创意提升</div></div></div>
+    <div class="day-card"><div class="day-title">第7日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>中期复盘·成长总结</div><div class="course-item"><span class="course-time">第2课：</span>职业体验·记者模拟采访</div><div class="course-item"><span class="course-time">第3课：</span>户外生存创意挑战赛·综合比拼</div><div class="course-item"><span class="course-time">第4课：</span>成长手账·完善与梳理</div></div></div>
+    <div class="day-card"><div class="day-title">第8日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>公益实践·公益义卖策划</div><div class="course-item"><span class="course-time">第2课：</span>演讲与口才·主题演讲</div><div class="course-item"><span class="course-time">第3课：</span>中华文字守护者·文化探索</div><div class="course-item"><span class="course-time">第4课：</span>创意积分统计·成果回顾</div></div></div>
+    <div class="day-card"><div class="day-title">第9日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>职业体验·律师模拟辩论</div><div class="course-item"><span class="course-time">第2课：</span>短视频展示·互相点评</div><div class="course-item"><span class="course-time">第3课：</span>户外拓展·露营实战准备</div><div class="course-item"><span class="course-time">第4课：</span>创意毕业典礼·节目构思</div></div></div>
+    <div class="day-card"><div class="day-title">第10日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>公益义卖·实战开展</div><div class="course-item"><span class="course-time">第2课：</span>未来职业规划·分享交流</div><div class="course-item"><span class="course-time">第3课：</span>户外露营·实战体验</div><div class="course-item"><span class="course-time">第4课：</span>毕业典礼节目·初步排练</div></div></div>
+    <div class="day-card"><div class="day-title">第11日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>成长档案·完善总结</div><div class="course-item"><span class="course-time">第2课：</span>创意成果展·筹备布置</div><div class="course-item"><span class="course-time">第3课：</span>毕业典礼节目·最终排练</div><div class="course-item"><span class="course-time">第4课：</span>感恩分享·致谢相伴</div></div></div>
+    <div class="day-card"><div class="day-title">第12日</div><div class="course-grid"><div class="course-item"><span class="course-time">第1课：</span>创意成果展·成果展示</div><div class="course-item"><span class="course-time">第2课：</span>成长微电影·观看回顾</div><div class="course-item"><span class="course-time">第3课：</span>创意毕业典礼·精彩呈现</div><div class="course-item"><span class="course-time">第4课：</span>结营颁奖·逐梦前行</div></div></div>
+    <div class="note">📌 注：以上每课均有详细内容与收获，详见官方课程文档。</div>
+</div>
+
+<div style="text-align: center; margin-top: 24px;">
+    <a href="signup.html" class="btn">📝 立即报名（2980元）</a>
+    <a href="tel:05972833555" class="btn" style="background:#f4a261;">📞 电话咨询</a>
+</div>
+<div style="text-align: center; font-size: 12px; color: #aaa; margin-top: 20px;">龙岩·燕桂田夏令营研学中心 | 0597-2833555</div>
+
+<script>
+    const tabs = document.querySelectorAll('.tab');
+    const cards = { low: document.getElementById('lowAge'), mid: document.getElementById('midAge'), high: document.getElementById('highAge') };
+    tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+            const age = tab.getAttribute('data-age');
+            tabs.forEach(t => t.classList.remove('active'));
+            tab.classList.add('active');
+            Object.values(cards).forEach(c => c.classList.remove('active-age'));
+            if (age === 'low') cards.low.classList.add('active-age');
+            if (age === 'mid') cards.mid.classList.add('active-age');
+            if (age === 'high') cards.high.classList.add('active-age');
+        });
+    });
+</script>
+</body>
+</html>
